@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jafri Enterprises | Digital Marketing & AI Solutions</title>
+    <style>
+        /* Base Styles & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #1a1a2e;
+            color: #fff;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #e94560;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a:hover {
+            color: #e94560;
+            transition: color 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 26, 46, 0.9), rgba(26, 26, 46, 0.9)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #e94560;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #d63d55;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 5%;
+            text-align: center;
+            background-color: #fff;
+        }
+
+        .services h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #1a1a2e;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #f4f4f4;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border-bottom: 4px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-bottom: 4px solid #e94560;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #1a1a2e;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 5%;
+            background-color: #1a1a2e;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            font-size: 1.2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-item span {
+            color: #e94560;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f0f1a;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none; /* Can be replaced with a hamburger menu */
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="logo">Jafri Enterprises</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to Jafri Enterprises</h1>
+        <p>Your ultimate partner in scaling online presence, creating high-impact content, and engineering the future with AI.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>Our Expertise</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Digital Marketing & SEO</h3>
+                <p>Comprehensive strategies including Local SEO, On-Page SEO, and full-funnel digital marketing.</p>
+            </div>
+            <div class="card">
+                <h3>Ads Management</h3>
+                <p>Data-driven campaign scaling with specialized Meta Ads and Google Ads management.</p>
+            </div>
+            <div class="card">
+                <h3>Social Media & Graphics</h3>
+                <p>End-to-end Social Media Management, Graphic Design, and custom YouTube Thumbnails.</p>
+            </div>
+            <div class="card">
+                <h3>Content Creation</h3>
+                <p>Engaging storytelling through Article Writing, full Book Writing, and tailored copy.</p>
+            </div>
+            <div class="card">
+                <h3>Prompt Engineering</h3>
+                <p>Advanced AI prompt design and optimization to streamline workflows and generate targeted results.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Let's Work Together</h2>
+        <p>Ready to elevate your brand? Reach out to us directly to discuss your next project.</p>
+        <div class="contact-info">
+            <div class="contact-item">
+                <span>Phone / WhatsApp:</span> <a href="tel:03096417880">0309-6417880</a>
+            </div>
+            <div class="contact-item">
+                <span>Email:</span> <a href="mailto:Jafrienterprises@gmail.com">Jafrienterprises@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <span>Website:</span> <a href="http://www.Jafrienterprises.com" target="_blank">www.Jafrienterprises.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jafri Enterprises. Founded by Aun Abbas. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
